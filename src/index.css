@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #080808;
+  --color-obsidian-soft: #101010;
+  --color-obsidian-card: #131312;
+  --color-gold: #C9A227;
+  --color-gold-light: #DFB83A;
+  --color-gold-dark: #A6831B;
+  --color-ivory: #F5F3EE;
+  --color-stone-muted: #A9A49A;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #080808;
+    color: #F5F3EE;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+}
+
+/* Smooth fade/settle keyframe for modal */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.animate-modal-in {
+  animation: modalFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-modal-in {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}

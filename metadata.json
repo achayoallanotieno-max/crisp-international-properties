@@ -1,0 +1,6 @@
+{
+  "name": "Crisp International Properties",
+  "description": "Your Partner in Luxury Living — Premium real estate across Nairobi's most prestigious addresses including Karen, Muthaiga, Runda, Westlands, Kilimani, and Lavington.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
